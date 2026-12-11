@@ -53,7 +53,7 @@ function renderBallot(advance = false): void {
       <div class="image-grid" role="radiogroup" aria-labelledby="round-heading">
         ${order.map((index, position) => `
           <label class="image-choice" style="--image-ratio: ${round.width} / ${round.height}">
-            <input type="radio" name="favorite" value="${index}" aria-label="Image ${letters[position]}" />
+            <input type="radio" name="favorite" value="${position}" aria-label="Image ${letters[position]}" />
             <img src="${asset(round.images[index])}" width="${round.width}" height="${round.height}" alt="" />
             <span class="image-letter" aria-hidden="true">${letters[position]}</span>
             <span class="image-radio" aria-hidden="true"></span>
