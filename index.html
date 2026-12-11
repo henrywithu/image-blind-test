@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#131217" />
+    <meta name="description" content="Pick your favorite image across 12 blind rounds and find out which image generation model you preferred." />
+    <title>Blind Pick — Image model blind test</title>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="masthead-inner">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span>Blind Pick</span>
+        </div>
+        <span class="brand-detail">Image model blind test</span>
+        <button type="button" class="help-button" id="open-help">
+          <span class="help-icon" aria-hidden="true">?</span> How it works
+        </button>
+      </div>
+    </header>
+    <main id="app"></main>
+    <dialog id="help" aria-labelledby="help-heading">
+      <h2 id="help-heading">How it works</h2>
+      <ol class="instructions">
+        <li>Each round shows four images generated from the same prompt.</li>
+        <li>Choose your favorite and confirm your vote. Image positions are shuffled for every round.</li>
+        <li>After the final round, see how many of your votes went to each model.</li>
+      </ol>
+      <form method="dialog">
+        <button class="primary-button" autofocus>Got it</button>
+      </form>
+    </dialog>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
